@@ -1,11 +1,43 @@
-h2 {
-  color: #63b7db;
+h2 { 
+  color: #6495ed;
   font-family: sans-serif;
 }
 h3 {
-  color: cornflowerblue;
+  color: #6495ed;
   font-family: sans-serif;
 }
 body {
   background-color: #043458;
+}
+.warning {
+  color:crimson
+}
+.log-in, .delete {
+  padding: 10px 20px;
+}
+.log-in {
+  background-color:#6495ed
+}
+.delete {
+  background-color:#f74f44
+}
+#my-projects {
+  color:#6495ed;
+  background-color:aliceblue;
+}
+.headings-1, .headings-2, .headings-3 {
+  color:rgb(127, 127, 240)
+}
+.caa {
+  color:#043458;
+  padding:10px;
+  background-color:#6495ed;
+}
+#Once {
+  font-family:Arial;
+  text-transform:Capitalize;
+}
+#Twice {
+  font-family:Arial;
+  text-transform:lowercase;
 }
