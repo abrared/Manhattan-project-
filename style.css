@@ -34,10 +34,16 @@ body {
   background-color:#6495ed;
 }
 #Once {
-  font-family:Arial;
-  text-transform:Capitalize;
+  font-family:Times new roman;
+  text-transform:uppercase;
 }
 #Twice {
-  font-family:Arial;
+  font-family:Times new roman;
   text-transform:lowercase;
+}
+#castro {
+  font-size: 40px;
+}
+#mastro {
+  font-size: 30px;
 }
