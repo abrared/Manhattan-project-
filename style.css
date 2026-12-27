@@ -6,9 +6,6 @@ h3 {
   color: #6495ed;
   font-family: sans-serif;
 }
-body {
-  background-color: #043458;
-}
 .warning {
   color:crimson
 }
@@ -46,4 +43,33 @@ body {
 }
 #mastro {
   font-size: 30px;
+}
+#my-projects {
+  height : 40px;
+  width : 200px;
+  border-width: 3px;
+  border-style:solid;
+  border-color:burlywood;
+  text-align:center;
+}
+#navigation-bar {
+  height:60px;
+  background-color:black;
+  color:white;
+
+}
+button {
+  background-color: #f08804;
+}
+#logo {
+  color:#f08804;
+  font-size:20px;
+  margin-right:200px;
+  margin-left:10px;
+  text-decoration:none;
+}
+a {
+  margin-right:200px;
+  text-decoration:none;
+  color:white;
 }
