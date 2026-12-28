@@ -1,0 +1,32 @@
+#navigation-bar {
+    background-color:antiquewhite;
+    height:70px;
+    display:flex;
+    align-items:center;
+}
+#logo {
+    color:darksalmon;
+    font-size:25px;
+    font-weight:bold;
+    font-family:helvetica;
+    margin-left:40px;
+}
+a {
+    color:rgb(172, 70, 70);
+    margin-right:150px;
+    text-decoration:none;
+    font-size:18px;
+    font-family:helvetica;
+    font-weight:bold;
+}
+input {
+    padding:8px;
+    border-radius:10px;
+    background-color:rgb(231, 230, 230);
+}
+button {
+    background-color:darksalmon;
+    border-radius:4px;
+    padding:6px;
+
+}

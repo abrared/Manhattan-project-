@@ -73,3 +73,10 @@ a {
   text-decoration:none;
   color:white;
 }
+.domain {
+  background-color:rgba(0, 0, 255, 0.1);
+  color:white;
+  width:100px;
+  height:100px;
+
+}
